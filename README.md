@@ -1,8 +1,9 @@
 # DoaLink
 
-> Plataforma para conectar doadores, transportadores voluntários e instituições receptoras, facilitando e agilizando a logística de doações solidárias.
+<img width="1153" height="381" alt="image" src="https://github.com/user-attachments/assets/736fd45e-3a55-4d4a-a839-64079e969f27" />
 
----
+
+
 
 ## O que é o projeto
 
